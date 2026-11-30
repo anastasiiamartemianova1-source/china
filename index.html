@@ -41,8 +41,8 @@ dialog h2{font-size:30px}
 dialog p{margin:8px 0 18px}
 dialog form{all:unset}
 dialog .x{position:absolute;right:14px;top:10px;border:0;background:none;font-size:30px;line-height:1;color:var(--ink);cursor:pointer}
-.chan{display:block;margin-top:10px;padding:14px;border-radius:30px;color:#fff;font-weight:800;text-decoration:none}
-.chan.wa{background:#146c43}.chan.tg{background:#15679c}.chan.mx{background:#4b3bb5}
+.chan{display:block;margin-top:10px;padding:14px;border-radius:30px;background:var(--paper);color:var(--red);border:1.5px solid var(--gold);font-weight:800;text-decoration:none;transition:transform .2s}
+.chan:hover{transform:translateY(-2px)}
 dialog .tel{margin:18px 0 0;font-size:14px}
 dialog .tel a{color:var(--red);white-space:nowrap}
 header .btn{padding:9px 20px}
@@ -246,6 +246,33 @@ header .btn{padding:8px 12px;font-size:11px;letter-spacing:.02em;white-space:now
 .sticky.hide{transform:translateY(160%);visibility:hidden}
 footer{padding-bottom:96px}
 }
+.scene{position:relative;padding-bottom:clamp(70px,11vw,170px)}
+.scene>*{position:relative;z-index:1}
+.scene::after{content:"";position:absolute;z-index:0;left:50%;bottom:0;width:100vw;height:clamp(220px,36vw,520px);max-height:100%;transform:translateX(-50%);pointer-events:none;
+background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(transparent,#000 45%);mask-image:linear-gradient(transparent,#000 45%)}
+.bg-gory::after{background-image:url(foto/fon-gory.webp)}
+.bg-pekin::after{background-image:url(foto/fon-pekin.webp)}
+.bg-suzhou::after{background-image:url(foto/fon-suzhou.webp)}
+.bg-shanghai::after{background-image:url(foto/fon-shanghai.webp)}
+.bg-stena::after{background-image:url(foto/fon-stena.webp)}
+.moments{grid-template-columns:repeat(4,minmax(0,1fr))}
+.moments figcaption b{display:block;font:700 20px/1.25 var(--serif)}
+.moments figcaption span{display:block;margin-top:6px;font:600 13px/1.4 Manrope,sans-serif;opacity:.9}
+.revs{gap:30px 26px}
+.rev{position:relative;border:8px solid transparent;border-image:repeating-linear-gradient(45deg,var(--red) 0 12px,var(--card) 12px 18px,var(--gold) 18px 30px,var(--card) 30px 36px) 8;
+background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px 28px) 0 94px/100% calc(100% - 100px) no-repeat,var(--card);padding:18px 20px 22px;box-shadow:0 12px 26px rgba(74,13,11,.16);transform:rotate(-.9deg)}
+.rev:nth-child(even){transform:rotate(.9deg)}
+.rev h3{display:flex;align-items:center;min-height:70px;padding-right:144px;margin-bottom:6px}
+.rev p{line-height:28px}
+.rev::after{content:attr(data-stamp);position:absolute;right:14px;top:14px;width:48px;height:58px;display:grid;place-items:center;background:var(--red);color:var(--card);font:700 26px var(--cn);border:3px dotted var(--card);box-shadow:0 2px 8px rgba(43,29,24,.3);transform:rotate(5deg)}
+.rev::before{content:attr(data-city);position:absolute;right:68px;top:14px;width:72px;height:72px;display:grid;place-items:center;border:1.5px solid rgba(74,13,11,.4);border-radius:50%;box-shadow:0 0 0 3px transparent,inset 0 0 0 4px transparent,inset 0 0 0 5px rgba(74,13,11,.25);font:800 7.5px/1 Manrope,sans-serif;letter-spacing:0;text-transform:uppercase;color:rgba(74,13,11,.6);transform:rotate(-14deg);pointer-events:none}
+.nums{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:30px;text-align:center}
+.nums div{flex:0 1 300px;background:var(--card);border:1px solid rgba(184,137,62,.5);border-radius:12px;padding:18px 24px;font-weight:600}
+.nums strong{display:block;white-space:nowrap;font:700 52px/1.2 var(--serif);color:var(--red)}
+#partner .plaque{margin-top:44px}
+#moments h2{font-size:clamp(23px,6.8vw,54px)}
+@media(max-width:900px){.moments{grid-template-columns:repeat(2,minmax(0,1fr))}.revs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.moments figcaption b{font-size:15px}.moments figcaption span{font-size:11px}}
 .channels{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:720px;margin:0 auto}
 .channels .chan{flex:1 1 200px;margin:0;border:1.5px solid var(--card)}
 .cta .phone{margin:24px 0 0;font:700 24px/1.4 var(--serif)}
@@ -294,7 +321,7 @@ footer{padding-bottom:96px}
   <div><strong>6</strong>объектов ЮНЕСКО</div>
   <div><strong class="word-fact">Без визы</strong>весь 2027 год</div>
 </section>
-<section class="wrap block" id="solved">
+<section class="wrap block scene bg-gory" id="solved">
   <p class="sub">Всё решено за вас</p><h2>Вам остаётся только восхищаться</h2>
   <p class="lead-rev">Самые яркие места Китая за 10 дней. Вас за руку проведут по всем локациям и помогут с билетами: не нужно ни о чём думать.</p>
   <div class="lists"><div><h3>Берём на себя</h3><ul><li>Перелёты из Москвы и внутри Китая</li><li>Отели на всю поездку</li><li>Транспорт по программе</li><li>Входные билеты по программе</li><li>Русскоговорящего гида</li><li>Готовый маршрут по дням</li></ul></div><div class="no you"><h3>Вам остаётся</h3><ul><li>Смотреть на Шанхай с высоты</li><li>Шагать по стеклу над ущельем</li><li>Подниматься на Великую стену</li><li>Пробовать чай и национальную кухню</li><li>Восхищаться и фотографировать</li></ul></div></div>
@@ -302,14 +329,14 @@ footer{padding-bottom:96px}
   <p class="center"><a class="btn fill" href="#dates">ВЫБРАТЬ ДАТУ</a></p>
 </section>
 
-<section class="wrap block" id="now">
+<section class="wrap block scene bg-pekin" id="now">
   <p class="sub">Почему не стоит откладывать</p><h2>Весна 2027 уже открыта</h2>
   <div class="reasons"><article><strong>5</strong><h3>весенних вылетов</h3><p>Выбрать можно из пяти дат: с 25 марта по 27 мая 2027 года.</p></article><article><strong>50%</strong><h3>для брони</h3><p>Внесите всего 50% стоимости тура, чтобы забронировать места на самолёте и в туре. Цена фиксируется в долларах.</p></article><article><strong lang="zh" aria-hidden="true">团</strong><h3>места в группах ограничены</h3><p>Чтобы всем было комфортно. Бронируйте свою дату заранее.</p></article></div>
 </section>
 
 <section class="wrap block" id="moments">
-  <p class="sub">Ради чего летят в Китай</p><h2>Шесть моментов, которые вы запомните</h2>
-  <div class="moments"><figure><img src="foto/shanghai.webp" alt="Шанхай зажигается у вас на глазах"><figcaption>Шанхай зажигается у вас на глазах</figcaption></figure><figure><img src="foto/zhangjiajie.webp" alt="Горы выплывают из тумана"><figcaption>Горы выплывают из тумана</figcaption></figure><figure><img src="foto/den-5.webp" alt="Первый шаг по стеклу над ущельем"><figcaption>Первый шаг по стеклу над ущельем</figcaption></figure><figure><img src="foto/den-6.webp" alt="Небесные врата, и захватывает дух"><figcaption>Небесные врата, и захватывает дух</figcaption></figure><figure><img src="foto/den-7.webp" alt="Вы входите в город императоров"><figcaption>Вы входите в город императоров</figcaption></figure><figure><img src="foto/den-8.webp" alt="Великая стена, а ей не видно конца"><figcaption>Великая стена, а ей не видно конца</figcaption></figure></div>
+  <p class="sub">Локации, которые вы увидите</p><h2>Главные достопримечательности Китая</h2>
+  <div class="moments"><figure><img src="foto/shanghai.webp" alt="Небоскрёбы Шанхая и телебашня Восточная Жемчужина" loading="lazy"><figcaption><b>Телебашня и небоскрёбы</b><span>Шанхай зажигается у вас на глазах</span></figcaption></figure><figure><img src="foto/suzhou.webp" alt="Канал и каменный мост в Сучжоу" loading="lazy"><figcaption><b>Сады и каналы Сучжоу</b><span>Тихая вода и каменные мостики</span></figcaption></figure><figure><img src="foto/zhangjiajie.webp" alt="Горы Аватара в Чжанцзяцзе" loading="lazy"><figcaption><b>Горы Аватара</b><span>Чжанцзяцзе: пики выплывают из тумана</span></figcaption></figure><figure><img src="foto/den-5.webp" alt="Стеклянный мост в Чжанцзяцзе" loading="lazy"><figcaption><b>Стеклянный мост</b><span>Первый шаг по стеклу над ущельем</span></figcaption></figure><figure><img src="foto/den-6.webp" alt="Арка Небесные врата в Китае" loading="lazy"><figcaption><b>Небесные врата</b><span>Арка в скале, и захватывает дух</span></figcaption></figure><figure><img src="foto/den-7.webp" alt="Запретный город в Пекине" loading="lazy"><figcaption><b>Запретный город</b><span>Пекин: вы входите в город императоров</span></figcaption></figure><figure><img src="foto/den-8.webp" alt="Тур на Великую Китайскую стену" loading="lazy"><figcaption><b>Великая Китайская стена</b><span>Ей не видно конца</span></figcaption></figure><figure><img src="foto/beijing.webp" alt="Храм Неба в Пекине" loading="lazy"><figcaption><b>Храм Неба</b><span>Синяя крыша под небом Пекина</span></figcaption></figure></div>
 </section>
 
 
@@ -327,7 +354,7 @@ footer{padding-bottom:96px}
   </div>
 </section>
 
-<section class="wrap block" id="foryou">
+<section class="wrap block scene bg-suzhou" id="foryou">
   <p class="sub">Проверьте себя</p><h2>Этот тур для вас, если</h2>
   <div class="lists"><div><h3>Вам точно сюда</h3><ul><li>хотите увидеть горы «Аватара» своими глазами</li><li>летите в Китай впервые и не хотите разбираться с билетами и маршрутом</li><li>мечтаете за одну поездку увидеть и будущее, и древность</li><li>любите насыщенные дни и яркие впечатления</li></ul></div><div class="no minus"><h3>Лучше другой тур, если вы</h3><ul><li>ищете пляж и неспешный отдых</li><li>не любите много ходить</li><li>тяжело переносите перелёты и поздние переезды</li></ul></div></div>
 </section>
@@ -364,7 +391,7 @@ footer{padding-bottom:96px}
   <div class="lists"><div><h3>Включено</h3><ul><li>Перелёт Москва — Шанхай и Пекин — Москва</li><li>Внутренние перелёты</li><li>Отели по программе</li><li>Питание по программе: 17 завтраков, обедов и ужинов</li><li>Транспорт</li><li>Русскоговорящий гид</li><li>Экскурсии и входные билеты по программе</li></ul></div><div class="no"><h3>Оплачивается отдельно</h3><ul><li>Медицинская страховка (для Китая обязательна)</li><li>Страховка от невыезда — по желанию</li><li>Питание вне программы — от $10 с человека</li><li>Бизнес-класс — по запросу</li><li>Пекинский цирк — от $50, опера — от $40</li><li>Личные расходы</li></ul></div></div>
 </section>
 
-<section class="wrap block" id="dates">
+<section class="wrap block scene bg-shanghai" id="dates">
   <p class="sub">Выберите, когда лететь</p><h2>Даты и цены</h2>
   <p class="pay"><b>Чтобы забронировать, нужно внести всего 50% стоимости тура</b> Так за вами бронируются места на самолёте и в туре. Оставшиеся 50% можно внести в любое время, но не позднее чем за 21 рабочий день до выезда. Цена фиксируется в долларах, оплата по курсу на день оплаты.</p>
   <div class="dates"><article class="date"><b>25.03.2027</b><strong>280 117 ₽</strong><small>за человека в двухместном</small><button class="btn" type="button" data-contact data-date="25.03.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
@@ -378,25 +405,21 @@ footer{padding-bottom:96px}
   <ol class="steps"><li><b>Пишете нам</b><span>В мессенджер или по телефону.</span></li><li><b>Выбираем дату</b><span>Подбираем вылет под ваши планы.</span></li><li><b>Бронируете</b><span>Вносите 50%: места на самолёте и в туре за вами.</span></li><li><b>Летите</b><span>Вторые 50% — не позднее чем за 21 рабочий день до выезда.</span></li></ol>
 </section>
 
-<section class="wrap block">
-  <p class="sub">С кем вы летите</p><h2>Почему AM Travel</h2>
-  <div class="why4"><article><i>选</i><h3>Подбираем под вас</h3><p>Сначала расспрашиваем, потом предлагаем дату и размещение.</p></article><article><i>真</i><h3>Честно про нагрузку</h3><p>Заранее расскажем про перелёты, переезды и долгие пешие дни.</p></article><article><i>伴</i><h3>Гиды всегда рядом</h3><p>Во время поездки вас везде сопровождают гиды и рассказывают обо всех нюансах.</p></article></div>
-</section>
 
-<section class="wrap block" id="reviews">
+<section class="wrap block scene bg-stena" id="reviews">
   <p class="sub">Впечатления из поездок</p><h2>Что говорят туристы о туре «Аватар»</h2>
   <p class="lead-rev">Туристы возвращаются домой переполненные эмоциями и называют впечатления незабываемыми, а программу — грамотно составленной.</p>
-  <div class="revs"><article class="rev"><h3>Горы и города</h3><p>Шанхай ошеломляет небоскрёбами, набережной и старыми кварталами. А Чжанцзяцзе называют главным открытием поездки.</p></article>
-<article class="rev"><h3>Пекин</h3><p>Поражает масштаб: Запретный город ощущается городом в городе, где идёшь сквозь столетия. Великая стена оставляет очень сильное впечатление.</p></article>
-<article class="rev"><h3>Гиды</h3><p>О них говорят особенно тепло: рассказывают живо, помогают с бытовыми мелочами, всегда рядом и откликаются на просьбы.</p></article>
-<article class="rev"><h3>Организация</h3><p>Трансферы чёткие, маршрут продуман: после насыщенных дней идут более спокойные, остаётся и свободное время.</p></article>
-<article class="rev"><h3>Отели и еда</h3><p>Отели называют хорошими и удобными, автобусы комфортными. Национальную кухню советуют обязательно пробовать, а утка по-пекински запоминается как целый ритуал.</p></article>
-<article class="rev"><h3>Что учесть</h3><p>Перелёты и переезды между городами бывают ночными, и это утомляет. Зато дневное время отдано экскурсиям.</p></article>
+  <div class="revs"><article class="rev" data-stamp="山" data-city="Чжанцзяцзе"><h3>Горы и города</h3><p>Шанхай ошеломляет небоскрёбами, набережной и старыми кварталами. А Чжанцзяцзе называют главным открытием поездки.</p></article>
+<article class="rev" data-stamp="京" data-city="Пекин"><h3>Пекин</h3><p>Поражает масштаб: Запретный город ощущается городом в городе, где идёшь сквозь столетия. Великая стена оставляет очень сильное впечатление.</p></article>
+<article class="rev" data-stamp="伴" data-city="Шанхай"><h3>Гиды</h3><p>О них говорят особенно тепло: рассказывают живо, помогают с бытовыми мелочами, всегда рядом и откликаются на просьбы.</p></article>
+<article class="rev" data-stamp="路" data-city="Сучжоу"><h3>Организация</h3><p>Трансферы чёткие, маршрут продуман: после насыщенных дней идут более спокойные, остаётся и свободное время.</p></article>
+<article class="rev" data-stamp="食" data-city="Шанхай"><h3>Отели и еда</h3><p>Отели называют хорошими и удобными, автобусы комфортными. Национальную кухню советуют обязательно пробовать, а утка по-пекински запоминается как целый ритуал.</p></article>
+<article class="rev" data-stamp="记" data-city="Пекин"><h3>Что учесть</h3><p>Перелёты и переезды между городами бывают ночными, и это утомляет. Зато дневное время отдано экскурсиям.</p></article>
 </div>
   <p class="fine">По отзывам участников этого тура, сентябрь 2026 года.</p>
 </section>
 
-<section class="wrap block" id="faq">
+<section class="wrap block scene bg-pekin" id="faq">
   <p class="sub">Перед поездкой</p><h2>Частые вопросы</h2>
   <div class="acc"><details><summary><b>Нужна ли виза?</b></summary><div><p>Гражданам РФ виза не нужна при поездке до 30 дней. Безвизовый въезд действует весь 2027 год.</p></div></details>
 <details><summary><b>Нужна ли страховка?</b></summary><div><p>Да, медицинская страховка для Китая обязательна: полис ОМС там не действует.</p></div></details>
@@ -408,9 +431,12 @@ footer{padding-bottom:96px}
 </div>
 </section>
 
-<section class="wrap block" id="partner">
+<section class="wrap block scene bg-suzhou" id="partner">
+  <p class="sub">С кем вы летите</p><h2>Мы AM Travel Club</h2>
+  <div class="nums"><div><strong>15</strong>лет в туризме</div><div><strong>10 000+</strong>счастливых туристов слетали с нами</div></div>
+  <div class="why4"><article><i>选</i><h3>Подбираем под вас</h3><p>Сначала расспрашиваем, потом предлагаем дату и размещение.</p></article><article><i>真</i><h3>Честно про нагрузку</h3><p>Заранее расскажем про перелёты, переезды и долгие пешие дни.</p></article><article><i>伴</i><h3>Гиды всегда рядом</h3><p>Во время поездки вас везде сопровождают гиды и рассказывают обо всех нюансах.</p></article></div>
   <div class="plaque">
-    <h3>Тур проводится совместно с партнёром</h3>
+    <h3>Этот тур проводим совместно с партнёром</h3>
     <dl><div><dt>Туроператор</dt><dd>ООО «Чайна Трэвел»</dd></div><div><dt>Номер в реестре туроператоров</dt><dd>РТО 000126</dd></div><div><dt>Приказ о внесении в реестр</dt><dd>№ 181 от 07.08.2009</dd></div><div><dt>ИНН</dt><dd>7709354620</dd></div><div><dt>ОГРН</dt><dd>1037700064710</dd></div><div><dt>Адрес</dt><dd>105005, Москва, ул. Бауманская, д. 22, помещ. № 1</dd></div><div><dt>Финансовая защита туристов</dt><dd>фонд персональной ответственности туроператора</dd></div></dl>
   </div>
 </section>
