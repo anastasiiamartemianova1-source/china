@@ -250,6 +250,13 @@ footer{padding-bottom:96px}
 .channels .chan{flex:1 1 200px;margin:0;border:1.5px solid var(--card)}
 .cta .phone{margin:24px 0 0;font:700 24px/1.4 var(--serif)}
 .cta .phone a{color:var(--card);white-space:nowrap}
+.cookie{position:fixed;z-index:60;left:12px;right:12px;bottom:12px;max-width:760px;margin:0 auto;background:var(--card);border:1.5px solid var(--gold);border-radius:16px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px;box-shadow:0 10px 30px rgba(43,10,8,.3);font-size:14px;text-align:center}
+.cookie[hidden]{display:none}
+.cookie p{flex:1 1 300px}
+.cookie a{color:var(--red)}
+.cookie div{display:flex;gap:10px}
+.cookie .btn{padding:10px 22px}
+.linklike{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://anastasiiamartemianova1-source.github.io/china/#agency", "name": "AM Travel Club", "url": "https://anastasiiamartemianova1-source.github.io/china/", "telephone": "+7-932-110-40-22", "address": {"@type": "PostalAddress", "addressCountry": "RU", "addressLocality": "Екатеринбург", "streetAddress": "ул. Розы Люксембург, 37, офис 1", "postalCode": "620075"}}, {"@type": "TouristTrip", "name": "Аватар-тур в Китай из Москвы, 10 дней", "description": "Тур в Китай из Москвы на 10 дней: Шанхай, Сучжоу, горы Аватара в Чжанцзяцзе и Пекин. Перелёт, отели и гид. От 256 337 ₽, виза не нужна.", "url": "https://anastasiiamartemianova1-source.github.io/china/", "image": "https://anastasiiamartemianova1-source.github.io/china/foto/zhangjiajie.webp", "provider": {"@id": "https://anastasiiamartemianova1-source.github.io/china/#agency"}, "itinerary": [{"@type": "City", "name": "Шанхай"}, {"@type": "City", "name": "Сучжоу"}, {"@type": "City", "name": "Чжанцзяцзе"}, {"@type": "City", "name": "Пекин"}], "offers": {"@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": 256337, "highPrice": 280117, "offerCount": 5, "url": "https://anastasiiamartemianova1-source.github.io/china/#dates"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужна ли виза?", "acceptedAnswer": {"@type": "Answer", "text": "Гражданам РФ виза не нужна при поездке до 30 дней. Безвизовый въезд действует весь 2027 год."}}, {"@type": "Question", "name": "Нужна ли страховка?", "acceptedAnswer": {"@type": "Answer", "text": "Да, медицинская страховка для Китая обязательна: полис ОМС там не действует."}}, {"@type": "Question", "name": "Какие документы нужны для бронирования?", "acceptedAnswer": {"@type": "Answer", "text": "Чёткое фото полного разворота загранпаспорта каждого туриста."}}, {"@type": "Question", "name": "Насколько тур активный?", "acceptedAnswer": {"@type": "Answer", "text": "Много ходьбы, особенно в горах и на Великой стене. Есть перелёты, в том числе вечерний в Пекин."}}, {"@type": "Question", "name": "Что с билетами в Запретный город?", "acceptedAnswer": {"@type": "Answer", "text": "Они электронные и продаются по слотам. Если купить их не получится, стоимость билетов вернут."}}, {"@type": "Question", "name": "Как забронировать и оплатить?", "acceptedAnswer": {"@type": "Answer", "text": "Чтобы забронировать места на самолёте и в туре, нужно внести всего 50% стоимости тура. Оставшиеся 50% можно внести в любое время, но не позднее чем за 21 рабочий день до выезда. Цена фиксируется в долларах, оплата принимается по курсу на день оплаты."}}, {"@type": "Question", "name": "Будет ли с нами гид?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Во время поездки гиды сопровождают вас везде и рассказывают обо всех нюансах."}}]}]}</script>
 </head>
@@ -420,7 +427,7 @@ footer{padding-bottom:96px}
 </section>
   <p style="text-align:center;font-size:12px;opacity:.7;padding:14px 16px">Изображения, кроме фотографий отелей, — иллюстрации, созданные нейросетью.</p>
 </main>
-<footer class="wrap"><p><b>AM TRAVEL CLUB</b> · <a href="tel:+79321104022">+7 (932) 110-40-22</a> · <a href="mailto:trewel.elita@ya.ru">trewel.elita@ya.ru</a></p><p>Екатеринбург, ул. Розы Люксембург, 37, офис 1 · ООО «Клуб семейных путешествий», ИНН 6671388270, ОГРН 1126671001930</p></footer>
+<footer class="wrap"><p><b>AM TRAVEL CLUB</b> · <a href="tel:+79321104022">+7 (932) 110-40-22</a> · <a href="mailto:trewel.elita@ya.ru">trewel.elita@ya.ru</a></p><p>Екатеринбург, ул. Розы Люксембург, 37, офис 1 · ООО «Клуб семейных путешествий», ИНН 6671388270, ОГРН 1126671001930</p><p><a href="politika.html" target="_blank" rel="noopener">Политика обработки персональных данных</a> · <button type="button" class="linklike" id="cookie-settings">Настройки cookie</button></p></footer>
 <a class="sticky" id="sticky" href="#order">Узнать стоимость · от 256 337 ₽</a>
 
 <dialog id="contact" aria-labelledby="contact-title">
@@ -506,6 +513,41 @@ toggleSticky();
 
 const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); seen.unobserve(e.target); } }), {threshold: .2});
 document.querySelectorAll('.reveal').forEach(el => seen.observe(el));
+</script>
+<div class="cookie" id="cookie" role="region" aria-label="Использование cookie" hidden>
+  <p>Мы хотим использовать cookie и Яндекс.Метрику, чтобы понимать, что интересно посетителям. <a href="politika.html" target="_blank" rel="noopener">Политика обработки данных</a></p>
+  <div><button class="btn fill" type="button" id="cookie-yes">Принять</button><button class="btn" type="button" id="cookie-no">Отклонить</button></div>
+</div>
+<script>
+(() => {
+  const ID = 114782790, KEY = 'cookie-consent', banner = document.getElementById('cookie');
+  let started = false;
+  const read = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+  const save = value => { try { localStorage.setItem(KEY, value); } catch (e) {} };
+  function start() {
+    window['disableYaCounter' + ID] = false;
+    if (started) return;
+    started = true;
+    window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+    window.ym.l = Date.now();
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+    document.head.appendChild(tag);
+    ym(ID, 'init', {clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: false});
+  }
+  document.getElementById('cookie-yes').addEventListener('click', () => { save('yes'); banner.hidden = true; start(); });
+  document.getElementById('cookie-no').addEventListener('click', () => { save('no'); banner.hidden = true; window['disableYaCounter' + ID] = true; });
+  document.getElementById('cookie-settings').addEventListener('click', () => { banner.hidden = false; });
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href]');
+    if (!link || !started || read() !== 'yes') return;
+    const href = link.getAttribute('href');
+    const goal = [['https://wa.me/', 'whatsapp'], ['https://t.me/', 'telegram'], ['https://max.ru/', 'max'], ['tel:', 'phone']].find(pair => href.startsWith(pair[0]));
+    if (goal) ym(ID, 'reachGoal', goal[1]);
+  }, true);
+  if (read() === 'yes') start(); else if (read() !== 'no') banner.hidden = false;
+})();
 </script>
 </body>
 </html>
