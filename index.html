@@ -272,6 +272,8 @@ background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-we
 .mid .btn{font-size:18px;padding:22px 56px;border-radius:50px;box-shadow:0 12px 28px rgba(181,39,29,.28)}
 @media(max-width:600px){.mid .btn{display:block;max-width:340px;margin-inline:auto;padding:20px 24px;font-size:17px}}
 @media(max-width:600px){.route .branch.r{display:none}}
+.social{text-align:center;margin-top:44px}.social h3{font:700 24px/1.35 var(--serif)}.social p{margin:6px 0 18px}
+.social div{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .channels{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:720px;margin:0 auto}
 .channels .chan{flex:1 1 200px;margin:0;border:1.5px solid var(--card)}
 .cta .phone{margin:24px 0 0;font:700 24px/1.4 var(--serif)}
@@ -413,6 +415,7 @@ background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-we
   <p class="sub">С кем вы летите</p><h2>Тур проводим вместе с China Travel</h2>
   <p class="lead-rev">Наш партнёр помогает увидеть Китай с опытными профессиональными гидами, они сопровождают вас всю поездку.</p>
   <div class="nums"><div><strong>25</strong>лет опыта у China Travel</div><div><strong>15</strong>лет AM Travel Club в туризме</div><div><strong>10 000+</strong>счастливых туристов слетали с нами</div></div>
+  <div class="social"><h3>Познакомьтесь с нами поближе</h3><p>В канале обзоры стран и отелей, на Яндекс Картах отзывы наших туристов.</p><div><a class="btn" href="https://t.me/elita_travel_club" target="_blank" rel="noopener">НАШ TELEGRAM-КАНАЛ</a><a class="btn" href="https://yandex.ru/maps/org/am_travel/23378999348/reviews/" target="_blank" rel="noopener">ОТЗЫВЫ НА ЯНДЕКС КАРТАХ · ★ 4,9</a><a class="btn" href="https://am-travel-club.ru/" target="_blank" rel="noopener">НАШ САЙТ</a></div></div>
   <div class="plaque">
     <h3>Сведения о туроператоре</h3>
     <dl><div><dt>Туроператор</dt><dd>ООО «Чайна Трэвел»</dd></div><div><dt>Номер в реестре туроператоров</dt><dd>РТО 000126</dd></div><div><dt>Приказ о внесении в реестр</dt><dd>№ 181 от 07.08.2009</dd></div><div><dt>ИНН</dt><dd>7709354620</dd></div><div><dt>ОГРН</dt><dd>1037700064710</dd></div><div><dt>Адрес</dt><dd>105005, Москва, ул. Бауманская, д. 22, помещ. № 1</dd></div><div><dt>Финансовая защита туристов</dt><dd>фонд персональной ответственности туроператора</dd></div></dl>
@@ -548,7 +551,7 @@ document.querySelectorAll('.reveal').forEach(el => seen.observe(el));
     const link = event.target.closest('a[href]');
     if (!link || !started || read() !== 'yes') return;
     const href = link.getAttribute('href');
-    const goal = [['https://wa.me/', 'whatsapp'], ['https://t.me/', 'telegram'], ['https://max.ru/', 'max'], ['tel:', 'phone']].find(pair => href.startsWith(pair[0]));
+    const goal = [['https://wa.me/', 'whatsapp'], ['https://t.me/Anastasi_travel', 'telegram'], ['https://max.ru/', 'max'], ['tel:', 'phone']].find(pair => href.startsWith(pair[0]));
     if (goal) ym(ID, 'reachGoal', goal[1]);
   }, true);
   if (read() === 'yes') start(); else if (read() !== 'no') banner.hidden = false;
