@@ -274,6 +274,10 @@ background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-we
 @media(max-width:600px){.route .branch.r{display:none}}
 .social{text-align:center;margin-top:44px}.social h3{font:700 24px/1.35 var(--serif)}.social p{margin:6px 0 18px}
 .social div{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.duo{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:44px;align-items:center;max-width:980px;margin-inline:auto}
+.shot{margin:0;background:var(--card);padding:10px;border:1px solid rgba(184,137,62,.45);box-shadow:0 14px 30px rgba(74,13,11,.16);transform:rotate(-1.5deg)}
+.shot img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr);gap:28px}.duo .shot{order:2;width:100%;max-width:340px;margin-inline:auto}}
 .channels{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:720px;margin:0 auto}
 .channels .chan{flex:1 1 200px;margin:0;border:1.5px solid var(--card)}
 .cta .phone{margin:24px 0 0;font:700 24px/1.4 var(--sans);font-variant-numeric:lining-nums}
@@ -339,7 +343,7 @@ background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-we
     <article class="stop reveal"><div class="art" role="img" aria-label="Арка Небесные врата"><img class="photo" src="foto/den-6.webp" alt="Арка Небесные врата в Китае" loading="lazy"></div><div class="info"><span class="days">ДЕНЬ 6</span><p class="city">Чжанцзяцзе — Пекин</p><h3>Небесные врата</h3><p>Горы Тяньцзышань и огромная арка в скале, сквозь которую плывут облака. Вечером перелёт в Пекин: вылет около 21:40, в пути около полутора часов.</p><p class="meal">Питание в туре: завтрак, ужин</p></div></article>
     <article class="stop reveal"><div class="art" role="img" aria-label="Запретный город"><img class="photo" src="foto/den-7.webp" alt="Запретный город в Пекине" loading="lazy"></div><div class="info"><span class="days">ДЕНЬ 7</span><p class="city">Пекин<small>北京</small></p><h3>Сердце великой империи</h3><p>Храм Юнхэгун с ароматом благовоний, площадь Тяньаньмэнь и Запретный город: красные стены и золотые крыши, где жили императоры. А потом старинная торговая улица Дашилань.</p><p class="why"><b>Зачем сюда ехать</b>Пройти по истории собственными ногами и ощутить, насколько она огромна.</p><p class="meal">Питание в туре: завтрак, обед</p></div></article>
     <article class="stop reveal"><div class="art" role="img" aria-label="Великая Китайская стена"><img class="photo" src="foto/den-8.webp" alt="Тур на Великую Китайскую стену" loading="lazy"></div><div class="info"><span class="days">ДЕНЬ 8</span><p class="city">Пекин</p><h3>Вы на Великой стене</h3><p>Тот самый вид: стена убегает по хребтам за горизонт, а вы стоите на ней. Затем Летний дворец с парком Ихэюань и олимпийские объекты. Цирк или опера по желанию, за доплату.</p><p class="meal">Питание в туре: завтрак, обед</p></div></article>
-    <article class="stop reveal"><div class="art" role="img" aria-label="Храм Неба"><img class="photo" src="foto/beijing.webp" alt="Храм Неба в Пекине" loading="lazy"></div><div class="info"><span class="days">ДЕНЬ 9</span><p class="city">Пекин</p><h3>Храм Неба и вкус чая</h3><p>Круглый Храм Неба под синей крышей и чайная церемония: аромат, тишина и неспешные движения мастера.</p><p class="meal">Питание в туре: завтрак, обед</p></div></article>
+    <article class="stop reveal"><div class="art own" role="img" aria-label="У Храма Неба"><img class="photo" src="foto/own-hram.webp" alt="У Храма Неба в Пекине" loading="lazy"></div><div class="info"><span class="days">ДЕНЬ 9</span><p class="city">Пекин</p><h3>Храм Неба и вкус чая</h3><p>Круглый Храм Неба под синей крышей и чайная церемония: аромат, тишина и неспешные движения мастера.</p><p class="meal">Питание в туре: завтрак, обед</p></div></article>
     <article class="stop reveal"><div class="art" role="img" aria-label="Путешественница в аэропорту"><img class="photo" src="foto/den-10.webp" alt="Возвращение из тура по Китаю" loading="lazy"></div><div class="info"><span class="days">ДЕНЬ 10</span><p class="city">Пекин — Москва</p><h3>Домой с чемоданом впечатлений</h3><p>Завтрак, выезд из отеля до 12:00, трансфер в аэропорт и перелёт в Москву.</p><p class="meal">Питание в туре: завтрак</p></div></article>
   </div>
   <p class="fine">Порядок экскурсий может меняться.</p>
@@ -366,10 +370,15 @@ background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-we
 </section>
 
 <section class="wrap block scene bg-gory" id="solved">
+  <div class="duo">
+  <figure class="shot"><img src="foto/own-dvorec.webp" alt="Расписные крыши в Пекине" loading="lazy"></figure>
+  <div>
   <p class="sub">Опытные гиды всё продумали за вас</p><h2>Вам остаётся только наслаждаться</h2>
   <p class="lead-rev">Самые яркие места Китая за 10 дней. Вас за руку проведут по всем локациям и помогут с билетами: не нужно ни о чём думать.</p>
   <p class="offer">И всё это <b>от 256 337 ₽</b><em>включая перелёт с багажом и все локации программы</em><small>за чел. в двухместном размещении, это около 25 600 ₽ за каждый из 10 дней. Страховка, часть питания и личные расходы оплачиваются отдельно. Рубли по курсу на 30.11.2026.</small></p>
   <p class="center"><a class="btn fill" href="#dates">ВЫБРАТЬ ДАТУ</a></p>
+  </div>
+  </div>
 </section>
 
 <section class="wrap block scene bg-shanghai" id="dates">
@@ -432,7 +441,7 @@ background:center bottom/cover no-repeat;opacity:.42;mix-blend-mode:multiply;-we
   </div>
   <p class="phone"><a href="tel:+73433190363">+7 (343) 319-03-63</a></p>
 </section>
-  <p style="text-align:center;font-size:12px;opacity:.7;padding:14px 16px">Изображения, кроме фотографий отелей, — иллюстрации, созданные нейросетью.</p>
+  <p style="text-align:center;font-size:12px;opacity:.7;padding:14px 16px">Часть изображений создана или доработана нейросетью.</p>
 </main>
 <footer class="wrap"><p><b>AM TRAVEL CLUB</b> · <a href="tel:+73433190363">+7 (343) 319-03-63</a> · <a href="mailto:trewel.elita@ya.ru">trewel.elita@ya.ru</a></p><p>Екатеринбург, ул. Розы Люксембург, 37, офис 1 · ООО «Клуб семейных путешествий», ИНН 6671388270, ОГРН 1126671001930</p><p><a href="politika.html" target="_blank" rel="noopener">Политика обработки персональных данных</a> · <button type="button" class="linklike" id="cookie-settings">Настройки cookie</button></p></footer>
 <a class="sticky" id="sticky" href="#order">Хочу в Китай с вами</a>
