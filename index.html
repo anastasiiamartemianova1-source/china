@@ -86,15 +86,10 @@ svg{display:block;width:100%;height:100%}
 .pay b{display:block;font:700 24px/1.4 var(--serif);color:var(--red)}
 .deal b{font-style:normal;color:var(--red)}
 .facts .word-fact{font-size:clamp(28px,3.4vw,44px);line-height:1.42}
-.future{margin-top:50px;background:radial-gradient(120% 90% at 80% 0%,#8d1d16,var(--deep) 45%,#170605);color:#F8EBD6;padding:80px 0;position:relative;overflow:hidden}
-.future .big{position:absolute;right:-2%;top:-4%;font:700 clamp(160px,28vw,400px)/1 var(--cn);color:rgba(248,235,214,.06);writing-mode:vertical-rl}
 h2{font:700 clamp(32px,4.4vw,54px)/1.12 var(--serif);text-align:center}
 .sub{text-align:center;font:600 18px var(--sans);color:var(--gold);margin-bottom:8px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:48px;position:relative}
-.tc{border:1px solid rgba(184,137,62,.55);padding:10px;background:rgba(0,0,0,.28)}
 .art{position:relative;overflow:hidden;aspect-ratio:4/3}
-.tc h3{font:700 22px/1.25 var(--serif);margin:18px 10px 8px}
-.tc p{margin:0 10px 12px;font-size:14px;opacity:.88}
 
 .route{position:relative;padding-top:90px;padding-bottom:40px}
 .branch{position:absolute;width:min(240px,19vw);pointer-events:none;z-index:0}
@@ -228,7 +223,6 @@ header .btn{padding:8px 12px;font-size:11px;letter-spacing:.02em;white-space:now
 .moments img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
 .moments figure:hover img{transform:scale(1.07)}
 .moments figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 18px;background:linear-gradient(transparent,rgba(30,6,5,.9));color:#fff;font:700 20px/1.3 var(--serif)}
-#moments+.future{margin-top:80px}
 .mid{text-align:center;padding:30px 0 10px}
 .mid h3{font:700 clamp(24px,3vw,34px)/1.3 var(--serif);margin-bottom:16px}
 .steps-title{text-align:center;font:700 clamp(24px,3vw,32px)/1.3 var(--serif);margin:56px 0 22px}
@@ -273,6 +267,11 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
 #moments h2{font-size:clamp(23px,6.8vw,54px)}
 @media(max-width:900px){.moments{grid-template-columns:repeat(2,minmax(0,1fr))}.revs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.moments figcaption b{font-size:15px}.moments figcaption span{font-size:11px}}
+.first-date{margin:-10px 0 22px;font-weight:600;font-size:15px}
+.first-date a{display:inline-block;color:var(--ink);text-decoration:none;background:var(--card);border:1.5px solid var(--gold);border-radius:30px;padding:9px 18px}
+.first-date b{color:var(--red)}
+.date:first-child{border:2px solid var(--red);box-shadow:0 8px 22px rgba(181,39,29,.18)}
+.date .book{font-weight:800}
 .channels{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:720px;margin:0 auto}
 .channels .chan{flex:1 1 200px;margin:0;border:1.5px solid var(--card)}
 .cta .phone{margin:24px 0 0;font:700 24px/1.4 var(--serif)}
@@ -285,12 +284,12 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
 .cookie .btn{padding:10px 22px}
 .linklike{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://anastasiiamartemianova1-source.github.io/china/#agency", "name": "AM Travel Club", "url": "https://anastasiiamartemianova1-source.github.io/china/", "telephone": "+7-932-110-40-22", "address": {"@type": "PostalAddress", "addressCountry": "RU", "addressLocality": "Екатеринбург", "streetAddress": "ул. Розы Люксембург, 37, офис 1", "postalCode": "620075"}}, {"@type": "TouristTrip", "name": "Аватар-тур в Китай из Москвы, 10 дней", "description": "Тур в Китай из Москвы на 10 дней: Шанхай, Сучжоу, горы Аватара в Чжанцзяцзе и Пекин. Перелёт, отели и гид. От 256 337 ₽, виза не нужна.", "url": "https://anastasiiamartemianova1-source.github.io/china/", "image": "https://anastasiiamartemianova1-source.github.io/china/foto/zhangjiajie.webp", "provider": {"@id": "https://anastasiiamartemianova1-source.github.io/china/#agency"}, "itinerary": [{"@type": "City", "name": "Шанхай"}, {"@type": "City", "name": "Сучжоу"}, {"@type": "City", "name": "Чжанцзяцзе"}, {"@type": "City", "name": "Пекин"}], "offers": {"@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": 256337, "highPrice": 280117, "offerCount": 5, "url": "https://anastasiiamartemianova1-source.github.io/china/#dates"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужна ли виза?", "acceptedAnswer": {"@type": "Answer", "text": "Гражданам РФ виза не нужна при поездке до 30 дней. Безвизовый въезд действует весь 2027 год."}}, {"@type": "Question", "name": "Нужна ли страховка?", "acceptedAnswer": {"@type": "Answer", "text": "Да, медицинская страховка для Китая обязательна: полис ОМС там не действует."}}, {"@type": "Question", "name": "Какие документы нужны для бронирования?", "acceptedAnswer": {"@type": "Answer", "text": "Чёткое фото полного разворота загранпаспорта каждого туриста."}}, {"@type": "Question", "name": "Насколько тур активный?", "acceptedAnswer": {"@type": "Answer", "text": "Много ходьбы, особенно в горах и на Великой стене. Есть перелёты, в том числе вечерний в Пекин."}}, {"@type": "Question", "name": "Что с билетами в Запретный город?", "acceptedAnswer": {"@type": "Answer", "text": "Они электронные и продаются по слотам. Если купить их не получится, стоимость билетов вернут."}}, {"@type": "Question", "name": "Как забронировать и оплатить?", "acceptedAnswer": {"@type": "Answer", "text": "Чтобы забронировать места на самолёте и в туре, нужно внести всего 50% стоимости тура. Оставшиеся 50% можно внести в любое время, но не позднее чем за 21 рабочий день до выезда. Цена фиксируется в долларах, оплата принимается по курсу на день оплаты."}}, {"@type": "Question", "name": "Будет ли с нами гид?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Во время поездки гиды сопровождают вас везде и рассказывают обо всех нюансах."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://anastasiiamartemianova1-source.github.io/china/#agency", "name": "AM Travel Club", "url": "https://anastasiiamartemianova1-source.github.io/china/", "telephone": "+7-932-110-40-22", "address": {"@type": "PostalAddress", "addressCountry": "RU", "addressLocality": "Екатеринбург", "streetAddress": "ул. Розы Люксембург, 37, офис 1", "postalCode": "620075"}}, {"@type": "TouristTrip", "name": "Аватар-тур в Китай из Москвы, 10 дней", "description": "Тур в Китай из Москвы на 10 дней: Шанхай, Сучжоу, горы Аватара в Чжанцзяцзе и Пекин. Перелёт, отели и гид. От 256 337 ₽, виза не нужна.", "url": "https://anastasiiamartemianova1-source.github.io/china/", "image": "https://anastasiiamartemianova1-source.github.io/china/foto/zhangjiajie.webp", "provider": {"@id": "https://anastasiiamartemianova1-source.github.io/china/#agency"}, "itinerary": [{"@type": "City", "name": "Шанхай"}, {"@type": "City", "name": "Сучжоу"}, {"@type": "City", "name": "Чжанцзяцзе"}, {"@type": "City", "name": "Пекин"}], "offers": {"@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": 256337, "highPrice": 280117, "offerCount": 5, "url": "https://anastasiiamartemianova1-source.github.io/china/#dates"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужна ли виза?", "acceptedAnswer": {"@type": "Answer", "text": "Гражданам РФ виза не нужна при поездке до 30 дней. Безвизовый въезд действует весь 2027 год."}}, {"@type": "Question", "name": "Нужна ли страховка?", "acceptedAnswer": {"@type": "Answer", "text": "Да, медицинская страховка для Китая обязательна: полис ОМС там не действует."}}, {"@type": "Question", "name": "Какие документы нужны для бронирования?", "acceptedAnswer": {"@type": "Answer", "text": "Чёткое фото полного разворота загранпаспорта каждого туриста."}}, {"@type": "Question", "name": "Насколько тур активный?", "acceptedAnswer": {"@type": "Answer", "text": "Много ходьбы, особенно в горах и на Великой стене. Есть перелёты, в том числе вечерний в Пекин."}}, {"@type": "Question", "name": "Что с билетами в Запретный город?", "acceptedAnswer": {"@type": "Answer", "text": "Они электронные и продаются по слотам. Если купить их не получится, стоимость билетов вернут."}}, {"@type": "Question", "name": "Как забронировать и оплатить?", "acceptedAnswer": {"@type": "Answer", "text": "Чтобы забронировать места на самолёте и в туре, нужно внести всего 50% стоимости тура. Оставшиеся 50% можно внести в любое время, но не позднее чем за 21 рабочий день до выезда. Цена фиксируется в долларах, оплата принимается по курсу на день оплаты."}}, {"@type": "Question", "name": "Чем платить в Китае?", "acceptedAnswer": {"@type": "Answer", "text": "По QR-коду здесь платят почти везде, от уличной лавки до чайного дома."}}, {"@type": "Question", "name": "Будет ли с нами гид?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Во время поездки гиды сопровождают вас везде и рассказывают обо всех нюансах."}}]}]}</script>
 </head>
 <body>
 <header class="wrap">
   <div class="logo"><span class="seal">中国</span>AM TRAVEL CLUB</div>
-  <nav><a href="#future">Технологии</a><a href="#route">Программа по дням</a><a href="#dates">Даты и цены</a><a href="#reviews">Отзывы</a><a href="#order">Контакты</a></nav>
+  <nav><a href="#route">Программа по дням</a><a href="#dates">Даты и цены</a><a href="#reviews">Отзывы</a><a href="#order">Контакты</a></nav>
   <button class="btn" type="button" data-contact aria-haspopup="dialog">Связаться с нами</button>
 </header>
 
@@ -298,9 +297,10 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
 <section class="wrap hero">
   <div>
     <h1><span class="over">Аватар-тур в Китай из Москвы</span> Страна, где древность встречает <em>будущее</em></h1>
-    <p class="lead">Неоновый Шанхай, горы «Аватара» и императорский Пекин. Всё продумано за вас, а вам остаётся восхищаться.</p>
+    <p class="lead">Неоновый Шанхай, горы «Аватара» и императорский Пекин в одном путешествии.</p>
     <p class="price-tag"><b>от 256 337 ₽</b><span>за человека в двухместном, вместе с перелётом</span></p>
-    <div class="btns"><a class="btn fill" href="#dates">ПОДОБРАТЬ ДАТУ</a><a class="btn" href="#route">СМОТРЕТЬ МАРШРУТ</a></div>
+    <p class="first-date"><a href="#dates">Первый вылет весны — <b>25 марта</b>: 280 117 ₽</a></p>
+      <div class="btns"><a class="btn fill" href="#dates">ПОДОБРАТЬ ДАТУ</a><a class="btn" href="#route">СМОТРЕТЬ МАРШРУТ</a></div>
   </div>
   <div class="poster" role="img" aria-label="Коллаж: красная пагода на фоне слова Китай">
     <div class="word" aria-hidden="true">КИТАЙ</div>
@@ -321,44 +321,6 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
   <div><strong>6</strong>объектов ЮНЕСКО</div>
   <div><strong class="word-fact">Без визы</strong>весь 2027 год</div>
 </section>
-<section class="wrap block scene bg-gory" id="solved">
-  <p class="sub">Всё решено за вас</p><h2>Вам остаётся только восхищаться</h2>
-  <p class="lead-rev">Самые яркие места Китая за 10 дней. Вас за руку проведут по всем локациям и помогут с билетами: не нужно ни о чём думать.</p>
-  <div class="lists"><div><h3>Берём на себя</h3><ul><li>Перелёты из Москвы и внутри Китая</li><li>Отели на всю поездку</li><li>Транспорт по программе</li><li>Входные билеты по программе</li><li>Русскоговорящего гида</li><li>Готовый маршрут по дням</li></ul></div><div class="no you"><h3>Вам остаётся</h3><ul><li>Смотреть на Шанхай с высоты</li><li>Шагать по стеклу над ущельем</li><li>Подниматься на Великую стену</li><li>Пробовать чай и национальную кухню</li><li>Восхищаться и фотографировать</li></ul></div></div>
-  <p class="offer">И всё это <b>от 256 337 ₽</b><em>вместе с перелётом и всеми локациями программы</em><small>за человека в двухместном, это около 25 600 ₽ за каждый из 10 дней. Страховка, часть питания и личные расходы оплачиваются отдельно. Рубли по курсу на 30.11.2026.</small></p>
-  <p class="center"><a class="btn fill" href="#dates">ВЫБРАТЬ ДАТУ</a></p>
-</section>
-
-<section class="wrap block scene bg-pekin" id="now">
-  <p class="sub">Почему не стоит откладывать</p><h2>Весна 2027 уже открыта</h2>
-  <div class="reasons"><article><strong>5</strong><h3>весенних вылетов</h3><p>Выбрать можно из пяти дат: с 25 марта по 27 мая 2027 года.</p></article><article><strong>50%</strong><h3>для брони</h3><p>Внесите всего 50% стоимости тура, чтобы забронировать места на самолёте и в туре. Цена фиксируется в долларах.</p></article><article><strong lang="zh" aria-hidden="true">团</strong><h3>места в группах ограничены</h3><p>Чтобы всем было комфортно. Бронируйте свою дату заранее.</p></article></div>
-</section>
-
-<section class="wrap block" id="moments">
-  <p class="sub">Локации, которые вы увидите</p><h2>Главные достопримечательности Китая</h2>
-  <div class="moments"><figure><img src="foto/shanghai.webp" alt="Небоскрёбы Шанхая и телебашня Восточная Жемчужина" loading="lazy"><figcaption><b>Телебашня и небоскрёбы</b><span>Шанхай зажигается у вас на глазах</span></figcaption></figure><figure><img src="foto/suzhou.webp" alt="Канал и каменный мост в Сучжоу" loading="lazy"><figcaption><b>Сады и каналы Сучжоу</b><span>Тихая вода и каменные мостики</span></figcaption></figure><figure><img src="foto/zhangjiajie.webp" alt="Горы Аватара в Чжанцзяцзе" loading="lazy"><figcaption><b>Горы Аватара</b><span>Чжанцзяцзе: пики выплывают из тумана</span></figcaption></figure><figure><img src="foto/den-5.webp" alt="Стеклянный мост в Чжанцзяцзе" loading="lazy"><figcaption><b>Стеклянный мост</b><span>Первый шаг по стеклу над ущельем</span></figcaption></figure><figure><img src="foto/den-6.webp" alt="Арка Небесные врата в Китае" loading="lazy"><figcaption><b>Небесные врата</b><span>Арка в скале, и захватывает дух</span></figcaption></figure><figure><img src="foto/den-7.webp" alt="Запретный город в Пекине" loading="lazy"><figcaption><b>Запретный город</b><span>Пекин: вы входите в город императоров</span></figcaption></figure><figure><img src="foto/den-8.webp" alt="Тур на Великую Китайскую стену" loading="lazy"><figcaption><b>Великая Китайская стена</b><span>Ей не видно конца</span></figcaption></figure><figure><img src="foto/beijing.webp" alt="Храм Неба в Пекине" loading="lazy"><figcaption><b>Храм Неба</b><span>Синяя крыша под небом Пекина</span></figcaption></figure></div>
-</section>
-
-
-
-<section class="future" id="future">
-  <div class="big" aria-hidden="true">未来</div>
-  <div class="wrap">
-    <p class="sub">Тысячи лет — и один шаг</p>
-    <h2>Вы прилетаете в завтрашний день</h2>
-    <div class="cards">
-      <article class="tc reveal"><div class="art"><img class="photo" src="foto/oplata.webp" alt="Оплата по QR-коду на уличном рынке в Китае" loading="lazy"></div><h3>Телефон вместо кошелька</h3><p>По QR-коду здесь платят почти везде — от уличной лавки до чайного дома.</p></article>
-      <article class="tc reveal"><div class="art"><img class="photo" src="foto/neon.webp" alt="Ночные небоскрёбы в Китае" loading="lazy"></div><h3>Город, который не гаснет</h3><p>Небоскрёбы Пудуна и вид на них с телебашни «Восточная Жемчужина».</p></article>
-      <article class="tc reveal"><div class="art"><img class="photo" src="foto/poezd.webp" alt="Скоростной поезд в Китае" loading="lazy"></div><h3>Другие скорости</h3><p>Поезда до 350 км/ч и маглев. В программу не входят — можно попробовать в свободное время.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="wrap block scene bg-suzhou" id="foryou">
-  <p class="sub">Проверьте себя</p><h2>Этот тур для вас, если</h2>
-  <div class="lists"><div><h3>Вам точно сюда</h3><ul><li>хотите увидеть горы «Аватара» своими глазами</li><li>летите в Китай впервые и не хотите разбираться с билетами и маршрутом</li><li>мечтаете за одну поездку увидеть и будущее, и древность</li><li>любите насыщенные дни и яркие впечатления</li></ul></div><div class="no minus"><h3>Лучше другой тур, если вы</h3><ul><li>ищете пляж и неспешный отдых</li><li>не любите много ходить</li><li>тяжело переносите перелёты и поздние переезды</li></ul></div></div>
-</section>
-
 <section class="wrap route" id="route">
   <div class="branch l" data-branch></div><div class="branch r" data-branch></div>
   <div class="vert" aria-hidden="true">山水之间</div>
@@ -382,6 +344,29 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
   <div class="mid"><h3>Представили себя здесь?</h3><a class="btn fill" href="#dates">ХОЧУ ТАК ЖЕ</a></div>
 </section>
 
+<section class="wrap block scene bg-gory" id="solved">
+  <p class="sub">Наши опытные гиды всё продумали за вас</p><h2>Вам остаётся только наслаждаться</h2>
+  <p class="lead-rev">Самые яркие места Китая за 10 дней. Вас за руку проведут по всем локациям и помогут с билетами: не нужно ни о чём думать.</p>
+  <div class="lists"><div><h3>Берём на себя</h3><ul><li>Перелёты из Москвы и внутри Китая</li><li>Отели на всю поездку</li><li>Транспорт по программе</li><li>Входные билеты по программе</li><li>Русскоговорящего гида</li><li>Готовый маршрут по дням</li></ul></div><div class="no you"><h3>Вам остаётся</h3><ul><li>Смотреть на Шанхай с высоты</li><li>Шагать по стеклу над ущельем</li><li>Подниматься на Великую стену</li><li>Пробовать чай и национальную кухню</li><li>Восхищаться и фотографировать</li></ul></div></div>
+  <p class="offer">И всё это <b>от 256 337 ₽</b><em>вместе с перелётом и всеми локациями программы</em><small>за человека в двухместном, это около 25 600 ₽ за каждый из 10 дней. Страховка, часть питания и личные расходы оплачиваются отдельно. Рубли по курсу на 30.11.2026.</small></p>
+  <p class="center"><a class="btn fill" href="#dates">ВЫБРАТЬ ДАТУ</a></p>
+</section>
+
+<section class="wrap block scene bg-pekin" id="now">
+  <p class="sub">Почему не стоит откладывать</p><h2>Весна 2027 уже открыта</h2>
+  <div class="reasons"><article><strong>5</strong><h3>весенних вылетов</h3><p>Выбрать можно из пяти дат: с 25 марта по 27 мая 2027 года.</p></article><article><strong>50%</strong><h3>для брони</h3><p>Внесите всего 50% стоимости тура, чтобы забронировать места на самолёте и в туре. Цена фиксируется в долларах.</p></article><article><strong lang="zh" aria-hidden="true">团</strong><h3>места в группах ограничены</h3><p>Чтобы всем было комфортно. Бронируйте свою дату заранее.</p></article></div>
+</section>
+
+<section class="wrap block" id="moments">
+  <p class="sub">Локации, которые вы увидите</p><h2>Главные достопримечательности Китая</h2>
+  <div class="moments"><figure><img src="foto/shanghai.webp" alt="Небоскрёбы Шанхая и телебашня Восточная Жемчужина" loading="lazy"><figcaption><b>Телебашня и небоскрёбы</b><span>Шанхай зажигается у вас на глазах</span></figcaption></figure><figure><img src="foto/suzhou.webp" alt="Канал и каменный мост в Сучжоу" loading="lazy"><figcaption><b>Сады и каналы Сучжоу</b><span>Тихая вода и каменные мостики</span></figcaption></figure><figure><img src="foto/zhangjiajie.webp" alt="Горы Аватара в Чжанцзяцзе" loading="lazy"><figcaption><b>Горы Аватара</b><span>Чжанцзяцзе: пики выплывают из тумана</span></figcaption></figure><figure><img src="foto/den-5.webp" alt="Стеклянный мост в Чжанцзяцзе" loading="lazy"><figcaption><b>Стеклянный мост</b><span>Первый шаг по стеклу над ущельем</span></figcaption></figure><figure><img src="foto/den-6.webp" alt="Арка Небесные врата в Китае" loading="lazy"><figcaption><b>Небесные врата</b><span>Арка в скале, и захватывает дух</span></figcaption></figure><figure><img src="foto/den-7.webp" alt="Запретный город в Пекине" loading="lazy"><figcaption><b>Запретный город</b><span>Пекин: вы входите в город императоров</span></figcaption></figure><figure><img src="foto/den-8.webp" alt="Тур на Великую Китайскую стену" loading="lazy"><figcaption><b>Великая Китайская стена</b><span>Ей не видно конца</span></figcaption></figure><figure><img src="foto/beijing.webp" alt="Храм Неба в Пекине" loading="lazy"><figcaption><b>Храм Неба</b><span>Синяя крыша под небом Пекина</span></figcaption></figure></div>
+</section>
+
+<section class="wrap block scene bg-suzhou" id="foryou">
+  <p class="sub">Проверьте себя</p><h2>Этот тур для вас, если</h2>
+  <div class="lists"><div><h3>Вам точно сюда</h3><ul><li>хотите увидеть горы «Аватара» своими глазами</li><li>летите в Китай впервые и не хотите разбираться с билетами и маршрутом</li><li>мечтаете за одну поездку увидеть и будущее, и древность</li><li>любите насыщенные дни и яркие впечатления</li></ul></div><div class="no minus"><h3>Лучше другой тур, если вы</h3><ul><li>ищете пляж и неспешный отдых</li><li>не любите много ходить</li><li>тяжело переносите перелёты и поздние переезды</li></ul></div></div>
+</section>
+
 <section class="wrap block" id="hotels">
   <p class="sub">Где вы будете отдыхать</p><h2>Отели и что включено</h2>
   <div class="grid3"><article class="hotel"><div class="ph"><img src="foto/metropark-shanghai.webp" alt="Номер в Metropark Hotel Hongqiao Shanghai" loading="lazy"></div><small>Шанхай · 2 ночи</small><h3>Metropark Hotel Hongqiao Shanghai</h3><p>4* по китайской классификации или аналогичный</p></article>
@@ -394,11 +379,11 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
 <section class="wrap block scene bg-shanghai" id="dates">
   <p class="sub">Выберите, когда лететь</p><h2>Даты и цены</h2>
   <p class="pay"><b>Чтобы забронировать, нужно внести всего 50% стоимости тура</b> Так за вами бронируются места на самолёте и в туре. Оставшиеся 50% можно внести в любое время, но не позднее чем за 21 рабочий день до выезда. Цена фиксируется в долларах, оплата по курсу на день оплаты.</p>
-  <div class="dates"><article class="date"><b>25.03.2027</b><strong>280 117 ₽</strong><small>за человека в двухместном</small><button class="btn" type="button" data-contact data-date="25.03.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
-<article class="date"><b>27.04.2027</b><strong>261 094 ₽</strong><small>за человека в двухместном</small><button class="btn" type="button" data-contact data-date="27.04.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
-<article class="date"><b>29.04.2027</b><strong>261 094 ₽</strong><small>за человека в двухместном</small><button class="btn" type="button" data-contact data-date="29.04.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
-<article class="date"><b>06.05.2027</b><strong>261 094 ₽</strong><small>за человека в двухместном</small><button class="btn" type="button" data-contact data-date="06.05.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
-<article class="date"><b>27.05.2027</b><strong>256 337 ₽</strong><small>за человека в двухместном</small><button class="btn" type="button" data-contact data-date="27.05.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
+  <div class="dates"><article class="date"><em>Первый вылет</em><b>25.03.2027</b><strong>280 117 ₽</strong><small>за человека в двухместном</small><small class="book">для брони ≈ 140 059 ₽</small><button class="btn" type="button" data-contact data-date="25.03.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
+<article class="date"><b>27.04.2027</b><strong>261 094 ₽</strong><small>за человека в двухместном</small><small class="book">для брони ≈ 130 547 ₽</small><button class="btn" type="button" data-contact data-date="27.04.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
+<article class="date"><b>29.04.2027</b><strong>261 094 ₽</strong><small>за человека в двухместном</small><small class="book">для брони ≈ 130 547 ₽</small><button class="btn" type="button" data-contact data-date="29.04.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
+<article class="date"><b>06.05.2027</b><strong>261 094 ₽</strong><small>за человека в двухместном</small><small class="book">для брони ≈ 130 547 ₽</small><button class="btn" type="button" data-contact data-date="06.05.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
+<article class="date"><b>27.05.2027</b><strong>256 337 ₽</strong><small>за человека в двухместном</small><small class="book">для брони ≈ 128 169 ₽</small><button class="btn" type="button" data-contact data-date="27.05.2027" aria-haspopup="dialog">ВЫБРАТЬ</button></article>
 </div>
   <p class="fine">Рубли рассчитаны по курсу на 30.11.2026 (86,4691 ₽ за доллар), сумма к оплате зависит от курса на день оплаты. Цены не являются публичной офертой.</p>
   <h3 class="steps-title">Четыре шага до поездки</h3>
@@ -427,6 +412,7 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
 <details><summary><b>Насколько тур активный?</b></summary><div><p>Много ходьбы, особенно в горах и на Великой стене. Есть перелёты, в том числе вечерний в Пекин.</p></div></details>
 <details><summary><b>Что с билетами в Запретный город?</b></summary><div><p>Они электронные и продаются по слотам. Если купить их не получится, стоимость билетов вернут.</p></div></details>
 <details><summary><b>Как забронировать и оплатить?</b></summary><div><p>Чтобы забронировать места на самолёте и в туре, нужно внести всего 50% стоимости тура. Оставшиеся 50% можно внести в любое время, но не позднее чем за 21 рабочий день до выезда. Цена фиксируется в долларах, оплата принимается по курсу на день оплаты.</p></div></details>
+<details><summary><b>Чем платить в Китае?</b></summary><div><p>По QR-коду здесь платят почти везде, от уличной лавки до чайного дома.</p></div></details>
 <details><summary><b>Будет ли с нами гид?</b></summary><div><p>Да. Во время поездки гиды сопровождают вас везде и рассказывают обо всех нюансах.</p></div></details>
 </div>
 </section>
@@ -459,7 +445,7 @@ background:repeating-linear-gradient(transparent 0 27px,rgba(184,137,62,.2) 27px
 <dialog id="contact" aria-labelledby="contact-title">
   <form method="dialog"><button class="x" aria-label="Закрыть">×</button></form>
   <h2 id="contact-title">Связаться с нами</h2>
-  <p id="pick" hidden>Вылет <b></b>: напишите нам эту дату.</p>
+  <p id="pick" hidden>Вылет <b></b>. В WhatsApp и Telegram сообщение уже заполнено, в Max напишите дату сами.</p>
   <p>Выберите, где вам удобнее написать.</p>
   <a class="chan wa" href="https://wa.me/79120360056" target="_blank" rel="noopener">WhatsApp</a>
   <a class="chan tg" href="https://t.me/elita_travel_club" target="_blank" rel="noopener">Telegram</a>
@@ -524,6 +510,7 @@ document.querySelectorAll('[data-contact]').forEach(button => button.addEventLis
   pick.querySelector('b').textContent = date || '';
   const text = 'Здравствуйте! Интересует «Аватар-тур» в Китай' + (date ? ', вылет ' + date : '') + '.';
   whatsapp.href = 'https://wa.me/79120360056?text=' + encodeURIComponent(text);
+  contact.querySelector('.tg').href = 'https://t.me/elita_travel_club?text=' + encodeURIComponent(text);
   contact.showModal();
 }));
 contact.addEventListener('click', e => { if (e.target === contact) contact.close(); });
